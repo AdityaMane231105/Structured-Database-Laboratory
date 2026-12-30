@@ -1,0 +1,855 @@
+{
+  "diagramType": 1,
+  "data": {
+    "nodes": [
+      {
+        "id": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+        "type": "Entity",
+        "position": {
+          "x": 100,
+          "y": 160
+        },
+        "data": {
+          "label": "CUSTOMER",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "b7012391-9264-4942-9389-ac8edde3ce7a",
+        "parentId": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+        "type": "Attribute",
+        "position": {
+          "x": 150,
+          "y": -45
+        },
+        "data": {
+          "label": "Customer_ID",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ac1c82b4-76f9-4ad0-9f81-f84484448dcc",
+        "parentId": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+        "type": "Attribute",
+        "position": {
+          "x": 260,
+          "y": -45
+        },
+        "data": {
+          "label": "Name",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "09f540c6-7d39-42a3-927e-188f02005e38",
+        "parentId": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+        "type": "Attribute",
+        "position": {
+          "x": 120,
+          "y": 85
+        },
+        "data": {
+          "label": "Address",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "8643253a-df76-4fff-a218-ec4ce27e864c",
+        "parentId": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+        "type": "Attribute",
+        "position": {
+          "x": 260,
+          "y": 20
+        },
+        "data": {
+          "label": "Phone",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "type": "Entity",
+        "position": {
+          "x": 510,
+          "y": 57
+        },
+        "data": {
+          "label": "CAR",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ea6ba6f6-7864-497e-88d3-5136bb3d0a43",
+        "parentId": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "type": "Attribute",
+        "position": {
+          "x": 148,
+          "y": -75
+        },
+        "data": {
+          "label": "Car_ID",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "f4ed7778-4557-4b1c-866b-686e545bef9b",
+        "parentId": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "type": "Attribute",
+        "position": {
+          "x": 260,
+          "y": -45
+        },
+        "data": {
+          "label": "Registration_No",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "2ba32f68-9f55-4b33-a041-433aeb5d5931",
+        "parentId": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "type": "Attribute",
+        "position": {
+          "x": 150,
+          "y": 20
+        },
+        "data": {
+          "label": "Model",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "63a33852-0184-4dd6-a45b-51f94e54bfb2",
+        "parentId": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "type": "Attribute",
+        "position": {
+          "x": 260,
+          "y": 20
+        },
+        "data": {
+          "label": "Make",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+        "type": "Entity",
+        "position": {
+          "x": 767,
+          "y": 172
+        },
+        "data": {
+          "label": "ACCIDENT",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "7639d707-fb8a-46ad-8705-acff1520e134",
+        "parentId": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+        "type": "Attribute",
+        "position": {
+          "x": 147,
+          "y": -87
+        },
+        "data": {
+          "label": "Accident_ID",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "8c90d54d-b50b-42fc-b744-471269a1cafc",
+        "parentId": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+        "type": "Attribute",
+        "position": {
+          "x": 260,
+          "y": -45
+        },
+        "data": {
+          "label": "Accident_Date",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "26d93737-41bd-4694-8876-b4708d0f4eea",
+        "parentId": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+        "type": "Attribute",
+        "position": {
+          "x": 150,
+          "y": 20
+        },
+        "data": {
+          "label": "Location",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "342f300c-a66a-41d5-9753-b51724bc255a",
+        "parentId": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+        "type": "Attribute",
+        "position": {
+          "x": 260,
+          "y": 20
+        },
+        "data": {
+          "label": "Description",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "type": "Entity",
+        "position": {
+          "x": 430,
+          "y": 460
+        },
+        "data": {
+          "label": "POLICY",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "46bb873f-f371-49b3-bac4-335153f43d36",
+        "parentId": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "type": "Attribute",
+        "position": {
+          "x": 161,
+          "y": -101
+        },
+        "data": {
+          "label": "Policy_ID",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "bd41bd65-b511-4622-9784-692c0fecf976",
+        "parentId": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "type": "Attribute",
+        "position": {
+          "x": 271,
+          "y": -78
+        },
+        "data": {
+          "label": "Start_Date",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "1909620e-3e80-4fc5-90f2-6dd97ef2094b",
+        "parentId": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "type": "Attribute",
+        "position": {
+          "x": 96,
+          "y": 67
+        },
+        "data": {
+          "label": "End_Date",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "5d6e4f59-093f-42b4-a905-832bb5906f35",
+        "parentId": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "type": "Attribute",
+        "position": {
+          "x": 316,
+          "y": 21
+        },
+        "data": {
+          "label": "Policy_Type",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "355b1e51-cd65-434e-80c3-28c7eeb7015e",
+        "type": "Entity",
+        "position": {
+          "x": 862,
+          "y": 390
+        },
+        "data": {
+          "label": "PREMIUM_PAYMENT",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "01898c3e-42e2-43d7-9358-79e2eb15fbe9",
+        "parentId": "355b1e51-cd65-434e-80c3-28c7eeb7015e",
+        "type": "Attribute",
+        "position": {
+          "x": 150,
+          "y": -45
+        },
+        "data": {
+          "label": "Payment_ID",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "854a6104-1187-4813-aafe-9ad971792a79",
+        "parentId": "355b1e51-cd65-434e-80c3-28c7eeb7015e",
+        "type": "Attribute",
+        "position": {
+          "x": 260,
+          "y": -45
+        },
+        "data": {
+          "label": "Amount",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "8ee8d2a3-cd2d-45e9-b6ac-fb9e4730bd95",
+        "parentId": "355b1e51-cd65-434e-80c3-28c7eeb7015e",
+        "type": "Attribute",
+        "position": {
+          "x": 150,
+          "y": 20
+        },
+        "data": {
+          "label": "Due_Date",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "f8238934-c168-4b99-9ed7-0728bf2308b4",
+        "parentId": "355b1e51-cd65-434e-80c3-28c7eeb7015e",
+        "type": "Attribute",
+        "position": {
+          "x": 260,
+          "y": 20
+        },
+        "data": {
+          "label": "Received_Date",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "65546403-38fe-47ce-9f15-8e7761e0c697",
+        "type": "Relationship",
+        "position": {
+          "x": 238,
+          "y": 176
+        },
+        "data": {
+          "label": "OWNS",
+          "sourceEntityDetails": {
+            "id": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "targetEntityDetails": {
+            "id": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "b19f9439-54b0-43de-a33d-c94ba5bf5403",
+        "type": "Relationship",
+        "position": {
+          "x": 595,
+          "y": 160
+        },
+        "data": {
+          "label": "INVOLVED_IN",
+          "sourceEntityDetails": {
+            "id": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false
+      },
+      {
+        "id": "040ecd16-1b77-4fc8-b93e-6445f52cea8b",
+        "type": "Relationship",
+        "position": {
+          "x": 430,
+          "y": 310
+        },
+        "data": {
+          "label": "COVERED_BY",
+          "sourceEntityDetails": {
+            "id": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false
+      },
+      {
+        "id": "2fdd65c8-63c2-416f-a9f7-7797a47ae29c",
+        "type": "Relationship",
+        "position": {
+          "x": 598,
+          "y": 462
+        },
+        "data": {
+          "label": "HAS_PAYMENT",
+          "sourceEntityDetails": {
+            "id": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "targetEntityDetails": {
+            "id": "355b1e51-cd65-434e-80c3-28c7eeb7015e",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": true,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "bb17f978-4b09-4efb-8431-670ff052190a",
+        "type": "Attribute",
+        "source": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+        "target": "b7012391-9264-4942-9389-ac8edde3ce7a"
+      },
+      {
+        "id": "382f61c1-f0f5-45a5-bf00-ab1c6d93ef57",
+        "type": "Attribute",
+        "source": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+        "target": "ac1c82b4-76f9-4ad0-9f81-f84484448dcc"
+      },
+      {
+        "id": "73488469-3b36-48bb-beae-500a8e667022",
+        "type": "Attribute",
+        "source": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+        "target": "09f540c6-7d39-42a3-927e-188f02005e38"
+      },
+      {
+        "id": "b98073cc-350a-4c9d-91e0-81d88210818c",
+        "type": "Attribute",
+        "source": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+        "target": "8643253a-df76-4fff-a218-ec4ce27e864c"
+      },
+      {
+        "id": "77497c4c-90ac-4b95-9039-78b179b098ef",
+        "type": "Attribute",
+        "source": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "target": "ea6ba6f6-7864-497e-88d3-5136bb3d0a43"
+      },
+      {
+        "id": "de11abbd-f57d-4136-ac83-b4894cf6d424",
+        "type": "Attribute",
+        "source": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "target": "f4ed7778-4557-4b1c-866b-686e545bef9b"
+      },
+      {
+        "id": "786a6646-4bb0-4697-9164-38e1a9744a61",
+        "type": "Attribute",
+        "source": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "target": "2ba32f68-9f55-4b33-a041-433aeb5d5931"
+      },
+      {
+        "id": "22650780-8e3c-4069-ac74-69af27362b39",
+        "type": "Attribute",
+        "source": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "target": "63a33852-0184-4dd6-a45b-51f94e54bfb2"
+      },
+      {
+        "id": "94330d1a-1680-48c5-8731-555c1bcc1b49",
+        "type": "Attribute",
+        "source": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+        "target": "7639d707-fb8a-46ad-8705-acff1520e134"
+      },
+      {
+        "id": "62aca2ae-0f4f-4f25-98ed-bdbcfd65a2f6",
+        "type": "Attribute",
+        "source": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+        "target": "8c90d54d-b50b-42fc-b744-471269a1cafc"
+      },
+      {
+        "id": "fa5de5a8-7d90-487a-906b-71463351e72d",
+        "type": "Attribute",
+        "source": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+        "target": "26d93737-41bd-4694-8876-b4708d0f4eea"
+      },
+      {
+        "id": "b65cea88-a190-4d79-947d-e75de5f9e1ed",
+        "type": "Attribute",
+        "source": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+        "target": "342f300c-a66a-41d5-9753-b51724bc255a"
+      },
+      {
+        "id": "34d3c1f5-771c-4273-a285-50faf82da52a",
+        "type": "Attribute",
+        "source": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "target": "46bb873f-f371-49b3-bac4-335153f43d36"
+      },
+      {
+        "id": "ff1b399b-3549-4527-82c0-454c08ab74b0",
+        "type": "Attribute",
+        "source": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "target": "bd41bd65-b511-4622-9784-692c0fecf976"
+      },
+      {
+        "id": "bf6e8dc8-60aa-4628-b5e0-6873b04ad92a",
+        "type": "Attribute",
+        "source": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "target": "1909620e-3e80-4fc5-90f2-6dd97ef2094b"
+      },
+      {
+        "id": "d65b3ea3-baa1-48c0-901d-b8ba080ef2ff",
+        "type": "Attribute",
+        "source": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "target": "5d6e4f59-093f-42b4-a905-832bb5906f35"
+      },
+      {
+        "id": "18387695-1ee5-4b24-ba55-0f5ce80559a6",
+        "type": "Attribute",
+        "source": "355b1e51-cd65-434e-80c3-28c7eeb7015e",
+        "target": "01898c3e-42e2-43d7-9358-79e2eb15fbe9"
+      },
+      {
+        "id": "1bd9bb0c-40c1-410a-b25e-4482be956fe1",
+        "type": "Attribute",
+        "source": "355b1e51-cd65-434e-80c3-28c7eeb7015e",
+        "target": "854a6104-1187-4813-aafe-9ad971792a79"
+      },
+      {
+        "id": "f1176c1e-3f92-478e-9e52-2239401bdbb3",
+        "type": "Attribute",
+        "source": "355b1e51-cd65-434e-80c3-28c7eeb7015e",
+        "target": "8ee8d2a3-cd2d-45e9-b6ac-fb9e4730bd95"
+      },
+      {
+        "id": "6a9105e4-f1a7-4f43-bc67-db4805a67a1a",
+        "type": "Attribute",
+        "source": "355b1e51-cd65-434e-80c3-28c7eeb7015e",
+        "target": "f8238934-c168-4b99-9ed7-0728bf2308b4"
+      },
+      {
+        "id": "65546403-38fe-47ce-9f15-8e7761e0c697->9cfe339b-d351-4af3-a34b-73b0e4948df0;9cfe339b-d351-4af3-a34b-73b0e4948df0->3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "type": "Relationship",
+        "source": "65546403-38fe-47ce-9f15-8e7761e0c697",
+        "target": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+        "data": {
+          "id": "65546403-38fe-47ce-9f15-8e7761e0c697->9cfe339b-d351-4af3-a34b-73b0e4948df0",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "65546403-38fe-47ce-9f15-8e7761e0c697->3e2f3fde-e7e1-43de-a478-3f993358e321;9cfe339b-d351-4af3-a34b-73b0e4948df0->3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "type": "Relationship",
+        "source": "65546403-38fe-47ce-9f15-8e7761e0c697",
+        "target": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "data": {
+          "id": "65546403-38fe-47ce-9f15-8e7761e0c697->3e2f3fde-e7e1-43de-a478-3f993358e321",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "b19f9439-54b0-43de-a33d-c94ba5bf5403->3e2f3fde-e7e1-43de-a478-3f993358e321;3e2f3fde-e7e1-43de-a478-3f993358e321->bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+        "type": "Relationship",
+        "source": "b19f9439-54b0-43de-a33d-c94ba5bf5403",
+        "target": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "data": {
+          "id": "b19f9439-54b0-43de-a33d-c94ba5bf5403->3e2f3fde-e7e1-43de-a478-3f993358e321",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "b19f9439-54b0-43de-a33d-c94ba5bf5403->bece2c13-9d9c-46b2-a330-63a8ce82c2bf;3e2f3fde-e7e1-43de-a478-3f993358e321->bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+        "type": "Relationship",
+        "source": "b19f9439-54b0-43de-a33d-c94ba5bf5403",
+        "target": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+        "data": {
+          "id": "b19f9439-54b0-43de-a33d-c94ba5bf5403->bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "040ecd16-1b77-4fc8-b93e-6445f52cea8b->3e2f3fde-e7e1-43de-a478-3f993358e321;3e2f3fde-e7e1-43de-a478-3f993358e321->f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "type": "Relationship",
+        "source": "040ecd16-1b77-4fc8-b93e-6445f52cea8b",
+        "target": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "data": {
+          "id": "040ecd16-1b77-4fc8-b93e-6445f52cea8b->3e2f3fde-e7e1-43de-a478-3f993358e321",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "040ecd16-1b77-4fc8-b93e-6445f52cea8b->f9a212ff-2d8f-4e68-ba1f-456b63cfd966;3e2f3fde-e7e1-43de-a478-3f993358e321->f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "type": "Relationship",
+        "source": "040ecd16-1b77-4fc8-b93e-6445f52cea8b",
+        "target": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "data": {
+          "id": "040ecd16-1b77-4fc8-b93e-6445f52cea8b->f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "2fdd65c8-63c2-416f-a9f7-7797a47ae29c->f9a212ff-2d8f-4e68-ba1f-456b63cfd966;f9a212ff-2d8f-4e68-ba1f-456b63cfd966->355b1e51-cd65-434e-80c3-28c7eeb7015e",
+        "type": "Relationship",
+        "source": "2fdd65c8-63c2-416f-a9f7-7797a47ae29c",
+        "target": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "data": {
+          "id": "2fdd65c8-63c2-416f-a9f7-7797a47ae29c->f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "2fdd65c8-63c2-416f-a9f7-7797a47ae29c->355b1e51-cd65-434e-80c3-28c7eeb7015e;f9a212ff-2d8f-4e68-ba1f-456b63cfd966->355b1e51-cd65-434e-80c3-28c7eeb7015e",
+        "type": "Relationship",
+        "source": "2fdd65c8-63c2-416f-a9f7-7797a47ae29c",
+        "target": "355b1e51-cd65-434e-80c3-28c7eeb7015e",
+        "data": {
+          "id": "2fdd65c8-63c2-416f-a9f7-7797a47ae29c->355b1e51-cd65-434e-80c3-28c7eeb7015e",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "Many"
+        }
+      }
+    ],
+    "viewport": {
+      "x": 428.7569876672371,
+      "y": 160.86731224415024,
+      "zoom": 0.8705505632961241
+    }
+  },
+  "name": "Car_Insurance_Company",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 534009
+  },
+  "id": 791292,
+  "updatedAtTimestamp": 1798615151
+}
