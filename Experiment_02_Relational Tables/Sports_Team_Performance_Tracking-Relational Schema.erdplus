@@ -1,0 +1,416 @@
+{
+  "diagramType": 2,
+  "data": {
+    "nodes": [
+      {
+        "id": "b1faa9fe-7413-404d-9a58-c6e1d6a1c916",
+        "type": "Table",
+        "position": {
+          "x": 100,
+          "y": 160
+        },
+        "data": {
+          "label": "TEAM",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "3b764633-0c98-4143-bb4f-8d2575800218",
+              "name": "Team_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "1c2df677-a6bc-4cfa-af90-b7321bc97be0",
+              "name": "Team_Name",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "a79389ca-5305-41fc-b90d-d6d96a693f3c",
+              "name": "Coach",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 101
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "404c6acb-3d7e-4334-b201-efda627f9d38",
+        "type": "Table",
+        "position": {
+          "x": 441.48698354997043,
+          "y": 74.99632173021945
+        },
+        "data": {
+          "label": "MATCH",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "b1b9f51d-2e9d-4fef-9f5e-130573d30d58",
+              "name": "Match_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "0fd2bde5-de07-43b9-bd23-3b0698d80604",
+              "name": "Match_Date",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "2ceda771-e876-4d45-bb3c-6b8d56016134",
+              "name": "Venue",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "70973bc7-4556-41f9-b551-d21c36af0b2b",
+              "name": "Opponent",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 126
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "191d9916-d22a-492a-b406-7424b44c8c80",
+        "type": "Table",
+        "position": {
+          "x": 793.312252294914,
+          "y": 135.87733454506227
+        },
+        "data": {
+          "label": "PLAYER",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "be4b7c9a-5699-4199-8063-f0cfabda40ea",
+              "name": "Player_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "5321839e-e691-49fb-92e5-16b5e13aa596",
+              "name": "Player_Name",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "1fc10412-e347-4920-9df0-7b01995e9d75",
+              "name": "Position",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "11f85dda-c6a0-42ad-b361-ed8b21fe4291",
+              "name": "Jersey_No",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 126
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "658565b1-5604-42a8-a1c2-e699382eae4a",
+        "type": "Table",
+        "position": {
+          "x": 174.18590857019575,
+          "y": 431.2825411250741
+        },
+        "data": {
+          "label": "TEAM_MATCH",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "0f4b85ae-aed9-405f-ba0d-08256794442c",
+              "name": "TeamMatch_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "024c80a7-8038-435a-a12e-87c60e01da3b",
+              "name": "Team_Score",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "2dca9ce4-b3cf-42aa-af27-a5c4364545ed",
+              "name": "Opponent_Score",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "db23e649-effc-43d6-8f78-e6bae2cc5515",
+              "name": "fk_TEAM",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "09df63cd-17b2-4818-b04d-bb0725acc56c",
+                "sourceTableId": "b1faa9fe-7413-404d-9a58-c6e1d6a1c916",
+                "columns": [
+                  {
+                    "id": "fk_3b764633-0c98-4143-bb4f-8d2575800218",
+                    "name": "Team_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": true
+            },
+            {
+              "id": "7b78b975-9724-4e90-b7d5-190c189618cd",
+              "name": "fk_MATCH",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "71a2e9a1-6c71-46a5-890a-1b2a3083d96f",
+                "sourceTableId": "404c6acb-3d7e-4334-b201-efda627f9d38",
+                "columns": [
+                  {
+                    "id": "fk_b1b9f51d-2e9d-4fef-9f5e-130573d30d58",
+                    "name": "Match_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": true
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 152
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "0d665cc3-a1c1-4d6b-a5d6-6d9455088c1d",
+        "type": "Table",
+        "position": {
+          "x": 754.5315503047302,
+          "y": 401.4163838951512
+        },
+        "data": {
+          "label": "PLAYER_MATCH_STATS",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "86d4de93-ac7f-46c5-94f7-b4046a7ebd29",
+              "name": "Stats_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "df3b36c5-d730-4128-a633-1c3901d88fe3",
+              "name": "Points",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "3b20003f-ae27-417f-a9a6-efd0760f5e95",
+              "name": "Assists",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "9a772c9a-f8d1-4394-babb-34bfa4a072e6",
+              "name": "Rebounds",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "57dcb7ac-ba87-49fe-941a-dab996c06fea",
+              "name": "Minutes_Played",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "3a690efe-c19b-4e4d-95e9-a65e54a14cd5",
+              "name": "fk_PLAYER",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "7ea89c36-e39a-4a5f-8708-fad3f1853fe6",
+                "sourceTableId": "191d9916-d22a-492a-b406-7424b44c8c80",
+                "columns": [
+                  {
+                    "id": "fk_be4b7c9a-5699-4199-8063-f0cfabda40ea",
+                    "name": "Player_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": true
+            },
+            {
+              "id": "ff7d658a-c0d7-43cf-b0c0-6ff3e853806a",
+              "name": "fk_MATCH",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "cb8fce56-99a7-43ae-8b91-595de351e60e",
+                "sourceTableId": "404c6acb-3d7e-4334-b201-efda627f9d38",
+                "columns": [
+                  {
+                    "id": "fk_b1b9f51d-2e9d-4fef-9f5e-130573d30d58",
+                    "name": "Match_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": true
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 202
+        },
+        "selected": true,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "b1faa9fe-7413-404d-9a58-c6e1d6a1c916->658565b1-5604-42a8-a1c2-e699382eae4a_09df63cd-17b2-4818-b04d-bb0725acc56c",
+        "type": "Relational",
+        "source": "b1faa9fe-7413-404d-9a58-c6e1d6a1c916",
+        "targetHandle": "foreign-key-handle-09df63cd-17b2-4818-b04d-bb0725acc56c",
+        "target": "658565b1-5604-42a8-a1c2-e699382eae4a",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "09df63cd-17b2-4818-b04d-bb0725acc56c",
+            "sourceTableId": "b1faa9fe-7413-404d-9a58-c6e1d6a1c916",
+            "columns": [
+              {
+                "id": "fk_3b764633-0c98-4143-bb4f-8d2575800218",
+                "name": "Team_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "404c6acb-3d7e-4334-b201-efda627f9d38->658565b1-5604-42a8-a1c2-e699382eae4a_71a2e9a1-6c71-46a5-890a-1b2a3083d96f",
+        "type": "Relational",
+        "source": "404c6acb-3d7e-4334-b201-efda627f9d38",
+        "targetHandle": "foreign-key-handle-71a2e9a1-6c71-46a5-890a-1b2a3083d96f",
+        "target": "658565b1-5604-42a8-a1c2-e699382eae4a",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "71a2e9a1-6c71-46a5-890a-1b2a3083d96f",
+            "sourceTableId": "404c6acb-3d7e-4334-b201-efda627f9d38",
+            "columns": [
+              {
+                "id": "fk_b1b9f51d-2e9d-4fef-9f5e-130573d30d58",
+                "name": "Match_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "191d9916-d22a-492a-b406-7424b44c8c80->0d665cc3-a1c1-4d6b-a5d6-6d9455088c1d_7ea89c36-e39a-4a5f-8708-fad3f1853fe6",
+        "type": "Relational",
+        "source": "191d9916-d22a-492a-b406-7424b44c8c80",
+        "targetHandle": "foreign-key-handle-7ea89c36-e39a-4a5f-8708-fad3f1853fe6",
+        "target": "0d665cc3-a1c1-4d6b-a5d6-6d9455088c1d",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "7ea89c36-e39a-4a5f-8708-fad3f1853fe6",
+            "sourceTableId": "191d9916-d22a-492a-b406-7424b44c8c80",
+            "columns": [
+              {
+                "id": "fk_be4b7c9a-5699-4199-8063-f0cfabda40ea",
+                "name": "Player_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "404c6acb-3d7e-4334-b201-efda627f9d38->0d665cc3-a1c1-4d6b-a5d6-6d9455088c1d_cb8fce56-99a7-43ae-8b91-595de351e60e",
+        "type": "Relational",
+        "source": "404c6acb-3d7e-4334-b201-efda627f9d38",
+        "targetHandle": "foreign-key-handle-cb8fce56-99a7-43ae-8b91-595de351e60e",
+        "target": "0d665cc3-a1c1-4d6b-a5d6-6d9455088c1d",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "cb8fce56-99a7-43ae-8b91-595de351e60e",
+            "sourceTableId": "404c6acb-3d7e-4334-b201-efda627f9d38",
+            "columns": [
+              {
+                "id": "fk_b1b9f51d-2e9d-4fef-9f5e-130573d30d58",
+                "name": "Match_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "viewport": {
+      "x": 462.0904037062386,
+      "y": 79.70045433621226,
+      "zoom": 0.8705505632961243
+    }
+  },
+  "name": "Sports_Team_Performance_Tracking-Relational Schema",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 534009
+  },
+  "id": 791303,
+  "updatedAtTimestamp": 1798615046
+}

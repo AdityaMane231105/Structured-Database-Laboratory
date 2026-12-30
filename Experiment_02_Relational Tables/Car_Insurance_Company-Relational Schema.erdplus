@@ -1,0 +1,552 @@
+{
+  "diagramType": 2,
+  "data": {
+    "nodes": [
+      {
+        "id": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+        "type": "Table",
+        "position": {
+          "x": 100,
+          "y": 160
+        },
+        "data": {
+          "label": "CUSTOMER",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "1c741387-0e7f-487a-ae39-3e16cfba74b3",
+              "name": "Customer_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "221ac678-9a78-492e-8294-8e8cbce34974",
+              "name": "Name",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "cf2227e8-859e-4549-adc9-a64c3613f57a",
+              "name": "Address",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "11fbf1b7-76ba-4b54-b382-a91a1b6015cc",
+              "name": "Phone",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 125
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "type": "Table",
+        "position": {
+          "x": 439,
+          "y": -45
+        },
+        "data": {
+          "label": "CAR",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "accb243a-f406-4297-a99d-3395a4d544a6",
+              "name": "Car_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "ae08340c-dcad-4dec-b7c7-4559d07ea3b1",
+              "name": "Registration_No",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "ba1f5ef4-fa2d-40ab-9b3d-a1be5fab1239",
+              "name": "Model",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "19c6e90b-549f-4711-a816-9c7107348d57",
+              "name": "Make",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "ff06db58-0d48-4b16-8fcb-4c84838ab203",
+              "name": "fk_CUSTOMER",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "9d56d8a5-ced8-4c49-991f-02b957344eba",
+                "sourceTableId": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+                "columns": [
+                  {
+                    "id": "fk_1c741387-0e7f-487a-ae39-3e16cfba74b3",
+                    "name": "Customer_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 150
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+        "type": "Table",
+        "position": {
+          "x": 767,
+          "y": 172
+        },
+        "data": {
+          "label": "ACCIDENT",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "3a4f3ab3-4448-4461-ae3d-992b86ca6c2e",
+              "name": "Accident_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "d4541c85-12ff-4703-bcab-e18c7af8e46d",
+              "name": "Accident_Date",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "2db2c4a2-32f2-4c77-a206-385f3ee8ceb5",
+              "name": "Location",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "c639428b-1d91-4d5d-95a4-1f33121326de",
+              "name": "Description",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 125
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "type": "Table",
+        "position": {
+          "x": 445,
+          "y": 400
+        },
+        "data": {
+          "label": "POLICY",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "f5441c94-c48d-4d29-95b5-4d60a7a2ddd0",
+              "name": "Policy_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "0f450753-1b01-48a6-8ad0-d4e163dba0ce",
+              "name": "Start_Date",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "221cf3d6-6120-47be-a146-09b60c2d6e36",
+              "name": "End_Date",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "fa6b8966-d043-4bd4-be3f-7ee777d213dc",
+              "name": "Policy_Type",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 125
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "355b1e51-cd65-434e-80c3-28c7eeb7015e",
+        "type": "Table",
+        "position": {
+          "x": 867,
+          "y": 350
+        },
+        "data": {
+          "label": "PREMIUM_PAYMENT",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "4437da3c-32cf-4ea3-bfe3-24c1dc380682",
+              "name": "Payment_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "6d0aeef0-844d-4f08-ad51-d496dfddd14a",
+              "name": "Amount",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "4a50ce03-a7e1-4ba8-8012-c12a958fafdc",
+              "name": "Due_Date",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "91eaee55-07d3-411a-84d2-973266df64b2",
+              "name": "Received_Date",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "2c32d66d-12cd-4a78-86c3-c2e7aea161b9",
+              "name": "fk_POLICY",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "b1f22dd0-fa61-40ec-923d-eae145898ba1",
+                "sourceTableId": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+                "columns": [
+                  {
+                    "id": "fk_f5441c94-c48d-4d29-95b5-4d60a7a2ddd0",
+                    "name": "Policy_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 150
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "2fb3db87-4400-463e-8fd8-136d37fb6768",
+        "type": "Table",
+        "position": {
+          "x": 770.5,
+          "y": 41.5
+        },
+        "data": {
+          "label": "INVOLVED_IN",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "97c8071b-42d3-42c5-a9fd-50c0574ee07b",
+              "name": "fk_CAR",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "c63f84d4-af65-4da3-a83d-09b5b1177779",
+                "sourceTableId": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+                "columns": [
+                  {
+                    "id": "fk_accb243a-f406-4297-a99d-3395a4d544a6",
+                    "name": "Car_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "81e9e4ef-0c80-4480-9dd0-67a2f4e7875b",
+              "name": "fk_ACCIDENT",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "4a65f03a-bd53-45c1-bf64-528129e57980",
+                "sourceTableId": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+                "columns": [
+                  {
+                    "id": "fk_3a4f3ab3-4448-4461-ae3d-992b86ca6c2e",
+                    "name": "Accident_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 77
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "aa860624-5570-4bf1-b4f7-cce61b384251",
+        "type": "Table",
+        "position": {
+          "x": 456,
+          "y": 223.5
+        },
+        "data": {
+          "label": "COVERED_BY",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "264f750b-8cdc-41f7-a040-64793a171be9",
+              "name": "fk_CAR",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "f31b9111-78dd-4a3c-932d-3545044c7dc8",
+                "sourceTableId": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+                "columns": [
+                  {
+                    "id": "fk_accb243a-f406-4297-a99d-3395a4d544a6",
+                    "name": "Car_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "ce3e39ea-5a62-4d73-babb-c528e0166c87",
+              "name": "fk_POLICY",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "19c66e25-be38-43a2-84cd-85b8d1d72b53",
+                "sourceTableId": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+                "columns": [
+                  {
+                    "id": "fk_f5441c94-c48d-4d29-95b5-4d60a7a2ddd0",
+                    "name": "Policy_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 77
+        },
+        "selected": false,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "9cfe339b-d351-4af3-a34b-73b0e4948df0->3e2f3fde-e7e1-43de-a478-3f993358e321_9d56d8a5-ced8-4c49-991f-02b957344eba",
+        "type": "Relational",
+        "source": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+        "targetHandle": "foreign-key-handle-9d56d8a5-ced8-4c49-991f-02b957344eba",
+        "target": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "9d56d8a5-ced8-4c49-991f-02b957344eba",
+            "sourceTableId": "9cfe339b-d351-4af3-a34b-73b0e4948df0",
+            "columns": [
+              {
+                "id": "fk_1c741387-0e7f-487a-ae39-3e16cfba74b3",
+                "name": "Customer_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966->355b1e51-cd65-434e-80c3-28c7eeb7015e_b1f22dd0-fa61-40ec-923d-eae145898ba1",
+        "type": "Relational",
+        "source": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "targetHandle": "foreign-key-handle-b1f22dd0-fa61-40ec-923d-eae145898ba1",
+        "target": "355b1e51-cd65-434e-80c3-28c7eeb7015e",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "b1f22dd0-fa61-40ec-923d-eae145898ba1",
+            "sourceTableId": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+            "columns": [
+              {
+                "id": "fk_f5441c94-c48d-4d29-95b5-4d60a7a2ddd0",
+                "name": "Policy_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "3e2f3fde-e7e1-43de-a478-3f993358e321->2fb3db87-4400-463e-8fd8-136d37fb6768_c63f84d4-af65-4da3-a83d-09b5b1177779",
+        "type": "Relational",
+        "source": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "targetHandle": "foreign-key-handle-c63f84d4-af65-4da3-a83d-09b5b1177779",
+        "target": "2fb3db87-4400-463e-8fd8-136d37fb6768",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "c63f84d4-af65-4da3-a83d-09b5b1177779",
+            "sourceTableId": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+            "columns": [
+              {
+                "id": "fk_accb243a-f406-4297-a99d-3395a4d544a6",
+                "name": "Car_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf->2fb3db87-4400-463e-8fd8-136d37fb6768_4a65f03a-bd53-45c1-bf64-528129e57980",
+        "type": "Relational",
+        "source": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+        "targetHandle": "foreign-key-handle-4a65f03a-bd53-45c1-bf64-528129e57980",
+        "target": "2fb3db87-4400-463e-8fd8-136d37fb6768",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "4a65f03a-bd53-45c1-bf64-528129e57980",
+            "sourceTableId": "bece2c13-9d9c-46b2-a330-63a8ce82c2bf",
+            "columns": [
+              {
+                "id": "fk_3a4f3ab3-4448-4461-ae3d-992b86ca6c2e",
+                "name": "Accident_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "3e2f3fde-e7e1-43de-a478-3f993358e321->aa860624-5570-4bf1-b4f7-cce61b384251_f31b9111-78dd-4a3c-932d-3545044c7dc8",
+        "type": "Relational",
+        "source": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+        "targetHandle": "foreign-key-handle-f31b9111-78dd-4a3c-932d-3545044c7dc8",
+        "target": "aa860624-5570-4bf1-b4f7-cce61b384251",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "f31b9111-78dd-4a3c-932d-3545044c7dc8",
+            "sourceTableId": "3e2f3fde-e7e1-43de-a478-3f993358e321",
+            "columns": [
+              {
+                "id": "fk_accb243a-f406-4297-a99d-3395a4d544a6",
+                "name": "Car_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966->aa860624-5570-4bf1-b4f7-cce61b384251_19c66e25-be38-43a2-84cd-85b8d1d72b53",
+        "type": "Relational",
+        "source": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+        "targetHandle": "foreign-key-handle-19c66e25-be38-43a2-84cd-85b8d1d72b53",
+        "target": "aa860624-5570-4bf1-b4f7-cce61b384251",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "19c66e25-be38-43a2-84cd-85b8d1d72b53",
+            "sourceTableId": "f9a212ff-2d8f-4e68-ba1f-456b63cfd966",
+            "columns": [
+              {
+                "id": "fk_f5441c94-c48d-4d29-95b5-4d60a7a2ddd0",
+                "name": "Policy_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "viewport": {
+      "x": 310.1748610845598,
+      "y": 157.8579401460282,
+      "zoom": 0.6573981145853666
+    }
+  },
+  "name": "Car_Insurance_Company-Relational Schema",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 534009
+  },
+  "id": 791305,
+  "updatedAtTimestamp": 1798640014
+}

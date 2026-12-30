@@ -1,0 +1,600 @@
+{
+  "diagramType": 2,
+  "data": {
+    "nodes": [
+      {
+        "id": "f1c6ea05-ff3c-4a40-abeb-2816223c0a13",
+        "type": "Table",
+        "position": {
+          "x": 100,
+          "y": 160
+        },
+        "data": {
+          "label": "COURSE",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "fa1e374a-b4b1-40fb-8fac-7b3aa3d88f92",
+              "name": "Course_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "a4699a1b-d18e-48da-b3f7-74f506c632d2",
+              "name": "Title",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "b2eb9589-df62-45e8-91f7-a97a187fe2cd",
+              "name": "Credits",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "940b6f40-81e4-4a36-930e-ddec77619f8e",
+              "name": "Syllabus",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 126
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "b9f3724a-935c-4556-a255-26c1a2b604ad",
+        "type": "Table",
+        "position": {
+          "x": 430,
+          "y": 160
+        },
+        "data": {
+          "label": "COURSE_OFFERING",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "5f171cea-9c84-4576-bf62-1c15e85bc870",
+              "name": "Offering_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "06e88c73-3e48-48d4-a0fb-ead620c157b2",
+              "name": "Year",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "1667510f-c1d1-4d1c-bd9a-f386c860b8c1",
+              "name": "Semester",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "afdc7300-2a22-4791-961a-ed37175bf34a",
+              "name": "Section_No",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "1a12c670-f86d-4784-b4b0-bb623c6bd48e",
+              "name": "Classroom",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "2fb4cd94-6ea3-42c5-bd97-17e77a3b8ad1",
+              "name": "Timings",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "fb353e9b-369f-4026-91fb-dd8e8e4badef",
+              "name": "fk_COURSE",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "3187c836-6795-4354-9119-f2ca011d1193",
+                "sourceTableId": "f1c6ea05-ff3c-4a40-abeb-2816223c0a13",
+                "columns": [
+                  {
+                    "id": "fk_fa1e374a-b4b1-40fb-8fac-7b3aa3d88f92",
+                    "name": "Course_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": true
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 202
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "e0e2458f-9b93-48d4-b304-6d469d83ee90",
+        "type": "Table",
+        "position": {
+          "x": 760,
+          "y": 160
+        },
+        "data": {
+          "label": "INSTRUCTOR",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "1588dcb3-c2dc-4d5f-a4e2-bff75e2168dc",
+              "name": "Instructor_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "4291ac4b-2080-4b6d-800e-272951db1757",
+              "name": "Name",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "1494c0e2-33a5-42ab-9864-387fb2d1bd02",
+              "name": "Department",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "fc9d9580-4b94-49a1-8fb3-72c1a9f1e66d",
+              "name": "Title",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 126
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "95ed8631-7e97-4848-ba6a-5de59fd69ba9",
+        "type": "Table",
+        "position": {
+          "x": 100,
+          "y": 460
+        },
+        "data": {
+          "label": "STUDENT",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "725c1c0e-986c-4ea0-b266-719b86b64824",
+              "name": "Student_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "5dd9d837-dc7d-4dba-8e0e-19b8ee5f4363",
+              "name": "Name",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "93399690-39df-401c-9f84-978d3ab0ade7",
+              "name": "Program",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 101
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "9ceaeb80-edf5-4695-a6e2-cae23f8fd116",
+        "type": "Table",
+        "position": {
+          "x": 430,
+          "y": 460
+        },
+        "data": {
+          "label": "ENROLLMENT",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "1bd3abbb-7153-479a-95c0-aa8abf735e00",
+              "name": "Enrollment_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "0c153c97-9243-45be-b32b-98ea896f109a",
+              "name": "Grade",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "d1072e7d-84da-472b-9136-1f6c9919533e",
+              "name": "Enrollment_Date",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "e2f8a24f-4c16-49aa-a936-31ea88077b15",
+              "name": "fk_STUDENT",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "5c3a8745-cbcb-44c8-97d7-d836c11a057a",
+                "sourceTableId": "95ed8631-7e97-4848-ba6a-5de59fd69ba9",
+                "columns": [
+                  {
+                    "id": "fk_725c1c0e-986c-4ea0-b266-719b86b64824",
+                    "name": "Student_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": true
+            },
+            {
+              "id": "98d3ac0a-ef3b-4081-bab0-d19770eb00bf",
+              "name": "fk_COURSE_OFFERING",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "829bae48-4c61-40c3-affa-8d145df28811",
+                "sourceTableId": "b9f3724a-935c-4556-a255-26c1a2b604ad",
+                "columns": [
+                  {
+                    "id": "fk_5f171cea-9c84-4576-bf62-1c15e85bc870",
+                    "name": "Offering_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": true
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 152
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "a5deff00-7ca9-4e5a-81ac-d3c52ff6cc30",
+        "type": "Table",
+        "position": {
+          "x": 74.50544786720513,
+          "y": 624.9954304243516
+        },
+        "data": {
+          "label": "COURSE_PREREQUISITE",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "6c30bd8e-80f6-479b-8320-9d1d30817057",
+              "name": "Prerequisite_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "64635a22-d591-41ef-86f1-435a495be10c",
+              "name": "fk_COURSE_1",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "77375be5-d5b6-4803-a575-5764899c28ed",
+                "sourceTableId": "f1c6ea05-ff3c-4a40-abeb-2816223c0a13",
+                "columns": [
+                  {
+                    "id": "fk_fa1e374a-b4b1-40fb-8fac-7b3aa3d88f92",
+                    "name": "Course_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "975b2ef6-0e8d-414b-a121-b0ca37efa936",
+              "name": "fk_COURSE_2",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "2fc6ee85-e513-4f35-ab85-2219de92a236",
+                "sourceTableId": "f1c6ea05-ff3c-4a40-abeb-2816223c0a13",
+                "columns": [
+                  {
+                    "id": "fk_fa1e374a-b4b1-40fb-8fac-7b3aa3d88f92",
+                    "name": "Course_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 103
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "2f1efe5d-89fe-4629-bece-020ea4af1b78",
+        "type": "Table",
+        "position": {
+          "x": 700.5606328618316,
+          "y": 37.45070278696749
+        },
+        "data": {
+          "label": "TAUGHT_BY",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "3537a04c-1819-44ac-b2de-c32d848e05b7",
+              "name": "fk_COURSE_OFFERING",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "027a2fe3-9c1e-49ba-b395-a73f6cd1fbba",
+                "sourceTableId": "b9f3724a-935c-4556-a255-26c1a2b604ad",
+                "columns": [
+                  {
+                    "id": "fk_5f171cea-9c84-4576-bf62-1c15e85bc870",
+                    "name": "Offering_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "5412c4ab-5c19-4aba-a686-4df07cf28e3b",
+              "name": "fk_INSTRUCTOR",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "066fa605-2763-4bc0-8262-bcaa30739ec7",
+                "sourceTableId": "e0e2458f-9b93-48d4-b304-6d469d83ee90",
+                "columns": [
+                  {
+                    "id": "fk_1588dcb3-c2dc-4d5f-a4e2-bff75e2168dc",
+                    "name": "Instructor_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 78
+        },
+        "selected": true,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "f1c6ea05-ff3c-4a40-abeb-2816223c0a13->b9f3724a-935c-4556-a255-26c1a2b604ad_3187c836-6795-4354-9119-f2ca011d1193",
+        "type": "Relational",
+        "source": "f1c6ea05-ff3c-4a40-abeb-2816223c0a13",
+        "targetHandle": "foreign-key-handle-3187c836-6795-4354-9119-f2ca011d1193",
+        "target": "b9f3724a-935c-4556-a255-26c1a2b604ad",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "3187c836-6795-4354-9119-f2ca011d1193",
+            "sourceTableId": "f1c6ea05-ff3c-4a40-abeb-2816223c0a13",
+            "columns": [
+              {
+                "id": "fk_fa1e374a-b4b1-40fb-8fac-7b3aa3d88f92",
+                "name": "Course_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "95ed8631-7e97-4848-ba6a-5de59fd69ba9->9ceaeb80-edf5-4695-a6e2-cae23f8fd116_5c3a8745-cbcb-44c8-97d7-d836c11a057a",
+        "type": "Relational",
+        "source": "95ed8631-7e97-4848-ba6a-5de59fd69ba9",
+        "targetHandle": "foreign-key-handle-5c3a8745-cbcb-44c8-97d7-d836c11a057a",
+        "target": "9ceaeb80-edf5-4695-a6e2-cae23f8fd116",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "5c3a8745-cbcb-44c8-97d7-d836c11a057a",
+            "sourceTableId": "95ed8631-7e97-4848-ba6a-5de59fd69ba9",
+            "columns": [
+              {
+                "id": "fk_725c1c0e-986c-4ea0-b266-719b86b64824",
+                "name": "Student_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "b9f3724a-935c-4556-a255-26c1a2b604ad->9ceaeb80-edf5-4695-a6e2-cae23f8fd116_829bae48-4c61-40c3-affa-8d145df28811",
+        "type": "Relational",
+        "source": "b9f3724a-935c-4556-a255-26c1a2b604ad",
+        "targetHandle": "foreign-key-handle-829bae48-4c61-40c3-affa-8d145df28811",
+        "target": "9ceaeb80-edf5-4695-a6e2-cae23f8fd116",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "829bae48-4c61-40c3-affa-8d145df28811",
+            "sourceTableId": "b9f3724a-935c-4556-a255-26c1a2b604ad",
+            "columns": [
+              {
+                "id": "fk_5f171cea-9c84-4576-bf62-1c15e85bc870",
+                "name": "Offering_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "f1c6ea05-ff3c-4a40-abeb-2816223c0a13->a5deff00-7ca9-4e5a-81ac-d3c52ff6cc30_77375be5-d5b6-4803-a575-5764899c28ed",
+        "type": "Relational",
+        "source": "f1c6ea05-ff3c-4a40-abeb-2816223c0a13",
+        "targetHandle": "foreign-key-handle-77375be5-d5b6-4803-a575-5764899c28ed",
+        "target": "a5deff00-7ca9-4e5a-81ac-d3c52ff6cc30",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "77375be5-d5b6-4803-a575-5764899c28ed",
+            "sourceTableId": "f1c6ea05-ff3c-4a40-abeb-2816223c0a13",
+            "columns": [
+              {
+                "id": "fk_fa1e374a-b4b1-40fb-8fac-7b3aa3d88f92",
+                "name": "Course_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "f1c6ea05-ff3c-4a40-abeb-2816223c0a13->a5deff00-7ca9-4e5a-81ac-d3c52ff6cc30_2fc6ee85-e513-4f35-ab85-2219de92a236",
+        "type": "Relational",
+        "source": "f1c6ea05-ff3c-4a40-abeb-2816223c0a13",
+        "targetHandle": "foreign-key-handle-2fc6ee85-e513-4f35-ab85-2219de92a236",
+        "target": "a5deff00-7ca9-4e5a-81ac-d3c52ff6cc30",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "2fc6ee85-e513-4f35-ab85-2219de92a236",
+            "sourceTableId": "f1c6ea05-ff3c-4a40-abeb-2816223c0a13",
+            "columns": [
+              {
+                "id": "fk_fa1e374a-b4b1-40fb-8fac-7b3aa3d88f92",
+                "name": "Course_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "b9f3724a-935c-4556-a255-26c1a2b604ad->2f1efe5d-89fe-4629-bece-020ea4af1b78_027a2fe3-9c1e-49ba-b395-a73f6cd1fbba",
+        "type": "Relational",
+        "source": "b9f3724a-935c-4556-a255-26c1a2b604ad",
+        "targetHandle": "foreign-key-handle-027a2fe3-9c1e-49ba-b395-a73f6cd1fbba",
+        "target": "2f1efe5d-89fe-4629-bece-020ea4af1b78",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "027a2fe3-9c1e-49ba-b395-a73f6cd1fbba",
+            "sourceTableId": "b9f3724a-935c-4556-a255-26c1a2b604ad",
+            "columns": [
+              {
+                "id": "fk_5f171cea-9c84-4576-bf62-1c15e85bc870",
+                "name": "Offering_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "e0e2458f-9b93-48d4-b304-6d469d83ee90->2f1efe5d-89fe-4629-bece-020ea4af1b78_066fa605-2763-4bc0-8262-bcaa30739ec7",
+        "type": "Relational",
+        "source": "e0e2458f-9b93-48d4-b304-6d469d83ee90",
+        "targetHandle": "foreign-key-handle-066fa605-2763-4bc0-8262-bcaa30739ec7",
+        "target": "2f1efe5d-89fe-4629-bece-020ea4af1b78",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "066fa605-2763-4bc0-8262-bcaa30739ec7",
+            "sourceTableId": "e0e2458f-9b93-48d4-b304-6d469d83ee90",
+            "columns": [
+              {
+                "id": "fk_1588dcb3-c2dc-4d5f-a4e2-bff75e2168dc",
+                "name": "Instructor_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "viewport": {
+      "x": 530.2835021266476,
+      "y": 76.84992717330135,
+      "zoom": 0.7578582832551993
+    }
+  },
+  "name": "University_Registrar_System-Relational Schema",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 534009
+  },
+  "id": 791300,
+  "updatedAtTimestamp": 1798614682
+}

@@ -1,0 +1,264 @@
+{
+  "diagramType": 2,
+  "data": {
+    "nodes": [
+      {
+        "id": "63909f96-a9b4-4c5c-8a52-a7ef81bf199a",
+        "type": "Table",
+        "position": {
+          "x": 100,
+          "y": 180
+        },
+        "data": {
+          "label": "PATIENT",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "6acfc8c1-bd39-415d-b842-13b8651e04ef",
+              "name": "Patient_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "9708d31c-49b6-4ad2-a762-5d56704865ca",
+              "name": "Patient_Name",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "14b4c583-8c72-4805-a68c-9a2d4b1adb8b",
+              "name": "Date_of_Birth",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "faa2b7c0-9afe-4e41-852c-dbacf73ee020",
+              "name": "Address",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "6faae7b0-6ccf-41fd-8166-8da01d77a01e",
+              "name": "Phone",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 151
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "c00f6a10-320c-4fc8-9579-3306eb76ab9f",
+        "type": "Table",
+        "position": {
+          "x": 760,
+          "y": 180
+        },
+        "data": {
+          "label": "DOCTOR",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "90d6892d-e5d7-46d8-975a-974aa9c4ed7d",
+              "name": "Doctor_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "10f6cc32-033a-47aa-808e-863d8393f71b",
+              "name": "Doctor_Name",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "13f9d992-f0ba-44e2-8d4b-f9901840c32c",
+              "name": "Specialization",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "c7e5d1d9-24d7-4a59-b02f-4a426555a715",
+              "name": "Phone",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 126
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "d1bdac5b-d8aa-4a29-93d4-cfdd721d04d9",
+        "type": "Table",
+        "position": {
+          "x": 412,
+          "y": 328
+        },
+        "data": {
+          "label": "TEST_EXAMINATION",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "68874e56-b96b-4aee-97e9-462a03b67a0b",
+              "name": "Test_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "a5fdb9f2-2eaa-4112-8594-89fd2f648ea3",
+              "name": "Test_Name",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "38e600b0-5961-43e3-8314-46b403dda62f",
+              "name": "Test_Date",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "2cd2bf2b-fb99-4808-9903-bd042980ad7d",
+              "name": "Result",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "0c12d36d-5fec-4694-8f77-1b9d7aa63021",
+              "name": "Remarks",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "c43ae504-664e-4c86-87e6-5893609fb053",
+              "name": "Test_Cost",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "c56eaa00-5bb7-4032-8966-384c99b30a16",
+              "name": "fk_PATIENT",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "8f1ef681-e50e-4727-923c-5d78241a99cf",
+                "sourceTableId": "63909f96-a9b4-4c5c-8a52-a7ef81bf199a",
+                "columns": [
+                  {
+                    "id": "fk_6acfc8c1-bd39-415d-b842-13b8651e04ef",
+                    "name": "Patient_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            },
+            {
+              "id": "10a20a89-67dd-4d92-a393-83600e50c5b0",
+              "name": "fk_DOCTOR",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "5c585a50-afae-4b51-ae63-7f123a6bd907",
+                "sourceTableId": "c00f6a10-320c-4fc8-9579-3306eb76ab9f",
+                "columns": [
+                  {
+                    "id": "fk_90d6892d-e5d7-46d8-975a-974aa9c4ed7d",
+                    "name": "Doctor_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 227
+        },
+        "selected": true,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "63909f96-a9b4-4c5c-8a52-a7ef81bf199a->d1bdac5b-d8aa-4a29-93d4-cfdd721d04d9_8f1ef681-e50e-4727-923c-5d78241a99cf",
+        "type": "Relational",
+        "source": "63909f96-a9b4-4c5c-8a52-a7ef81bf199a",
+        "targetHandle": "foreign-key-handle-8f1ef681-e50e-4727-923c-5d78241a99cf",
+        "target": "d1bdac5b-d8aa-4a29-93d4-cfdd721d04d9",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "8f1ef681-e50e-4727-923c-5d78241a99cf",
+            "sourceTableId": "63909f96-a9b4-4c5c-8a52-a7ef81bf199a",
+            "columns": [
+              {
+                "id": "fk_6acfc8c1-bd39-415d-b842-13b8651e04ef",
+                "name": "Patient_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "c00f6a10-320c-4fc8-9579-3306eb76ab9f->d1bdac5b-d8aa-4a29-93d4-cfdd721d04d9_5c585a50-afae-4b51-ae63-7f123a6bd907",
+        "type": "Relational",
+        "source": "c00f6a10-320c-4fc8-9579-3306eb76ab9f",
+        "targetHandle": "foreign-key-handle-5c585a50-afae-4b51-ae63-7f123a6bd907",
+        "target": "d1bdac5b-d8aa-4a29-93d4-cfdd721d04d9",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "5c585a50-afae-4b51-ae63-7f123a6bd907",
+            "sourceTableId": "c00f6a10-320c-4fc8-9579-3306eb76ab9f",
+            "columns": [
+              {
+                "id": "fk_90d6892d-e5d7-46d8-975a-974aa9c4ed7d",
+                "name": "Doctor_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "viewport": {
+      "x": 394,
+      "y": 12.5,
+      "zoom": 1
+    }
+  },
+  "name": "Hospital_Management_System-Relational Schema",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 534009
+  },
+  "id": 791304,
+  "updatedAtTimestamp": 1798615099
+}
